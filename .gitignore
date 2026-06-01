@@ -1,0 +1,13 @@
+# Ignore Jupyter Notebook checkpoints and cache
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+__pycache__/
+*.pyc
+
+# Ignore large raw CSV files to prevent GitHub upload blocks
+# (Uncomment the line below if you want to keep the raw file only on your local machine)
+# data/Amazon Sale Report.csv
+
+# System files
+.DS_Store
+Thumbs.db
